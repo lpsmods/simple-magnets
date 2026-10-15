@@ -7,20 +7,19 @@
 
 Easily pickup items and xp from far away!
 
+## Contributing
+
+This repository has multiple branches for each platform this Minecraft mod supports.
+
+- [`java`](https://github.com/lpsmods/simple-magnets/tree/1.21)
+- [`bedrock`](https://github.com/lpsmods/simple-magnets/tree/bedrock)
+
 ## Mod Data
 
 | Key       | Value            |
 | --------- |------------------|
-| namespace | `magnet`         |
+| namespace | `lpsm_magnet`    | 
 | slug      | `simple-magnets` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
 
 ## LINKS
 
