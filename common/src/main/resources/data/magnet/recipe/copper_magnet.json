@@ -1,5 +1,0 @@
-{
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": ["minecraft:copper_ingot", "magnet:gold_magnet"],
-  "result": { "id": "magnet:copper_magnet" }
-}

@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smithing_transform",
-  "addition": "minecraft:netherite_ingot",
-  "base": "magnet:diamond_magnet_block",
-  "template": "minecraft:netherite_upgrade_smithing_template",
-  "result": {
-    "id": "magnet:netherite_magnet_block"
-  }
-}
