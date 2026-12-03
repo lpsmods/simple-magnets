@@ -17,8 +17,8 @@ This repository has multiple branches for each platform this Minecraft mod suppo
 ## Mod Data
 
 | Key       | Value            |
-| --------- |------------------|
-| namespace | `lpsm_magnet`    | 
+| --------- | ---------------- |
+| namespace | `lpsm_magnet`    |
 | slug      | `simple-magnets` |
 
 ## LINKS
