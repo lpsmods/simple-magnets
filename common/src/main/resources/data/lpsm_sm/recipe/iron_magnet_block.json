@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["##", "##"],
+  "key": { "#": { "item": "lpsm_sm:iron_magnet" } },
+  "result": { "id": "lpsm_sm:iron_magnet_block" }
+}

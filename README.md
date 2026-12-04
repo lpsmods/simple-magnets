@@ -11,16 +11,8 @@ Easily pickup items and xp from far away!
 
 | Key       | Value            |
 | --------- |------------------|
-| namespace | `magnet`         |
+| namespace | `lpsm_sm`        |
 | slug      | `simple-magnets` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
 
 ## LINKS
 

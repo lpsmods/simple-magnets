@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lpsm_sm:iron_magnet_block"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "lpsm_sm:blocks/iron_magnet_block"
+}

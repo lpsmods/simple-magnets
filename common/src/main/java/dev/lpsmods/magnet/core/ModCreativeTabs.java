@@ -12,7 +12,7 @@ public class ModCreativeTabs {
     public static final RegistryEntry<CreativeModeTab> MAIN;
 
     static {
-        MAIN = RegistryEntry.creativeModeTab(ModUtils.makeId("simple_magnets"), builder -> {
+        MAIN = RegistryEntry.creativeModeTab(ModUtils.makeId("main"), builder -> {
             builder.title(Component.translatable("itemGroup."+Constants.MOD_ID));
             builder.icon(() -> {
                 return new ItemStack(ModItems.DIAMOND_MAGNET.get());

@@ -1,9 +1,9 @@
 {
   "values": [
-    "magnet:copper_magnet_block",
-    "magnet:diamond_magnet_block",
-    "magnet:gold_magnet_block",
-    "magnet:iron_magnet_block",
-    "magnet:netherite_magnet_block"
+    "lpsm_sm:copper_magnet_block",
+    "lpsm_sm:diamond_magnet_block",
+    "lpsm_sm:gold_magnet_block",
+    "lpsm_sm:iron_magnet_block",
+    "lpsm_sm:netherite_magnet_block"
   ]
 }

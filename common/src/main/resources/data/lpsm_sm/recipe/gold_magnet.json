@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:gold_ingot" },
+    { "item": "lpsm_sm:iron_magnet" }
+  ],
+  "result": { "id": "lpsm_sm:gold_magnet" }
+}
